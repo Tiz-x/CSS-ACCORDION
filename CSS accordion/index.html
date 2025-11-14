@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure CSS Accordion</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pure CSS Accordion</h1>
+
+        <div class="accordion">
+            <div class="accordion-item">
+                <input type="radio" name="accordion" id="item1" class="accordion-input" checked>
+                <label for="item1" class="accordion-label">What is a CSS Accordion?</label>
+                <div class="accordion-content">
+                    <p>
+                        A CSS accordion is an interactive component that expands and collapses content sections. This one uses pure CSS with no JavaScript - it relies on radio inputs and the :checked pseudo-class to control visibility.
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <input type="radio" name="accordion" id="item2" class="accordion-input">
+                <label for="item2" class="accordion-label">How does it work?</label>
+                <div class="accordion-content">
+                    <p>
+                        The accordion uses hidden radio inputs combined with labels. When a radio input is checked, the adjacent content area's max-height property animates from 0 to a larger value, creating a smooth expand effect. The :checked pseudo-class makes this all possible without JavaScript!
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <input type="radio" name="accordion" id="item3" class="accordion-input">
+                <label for="item3" class="accordion-label">What are the benefits?</label>
+                <div class="accordion-content">
+                    <p>
+                        Pure CSS accordions are lightweight, fast, and work without JavaScript. They're perfect for FAQ sections, collapsible content, and improving page performance. The radio button behavior ensures only one section is open at a time.
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <input type="radio" name="accordion" id="item4" class="accordion-input">
+                <label for="item4" class="accordion-label">Can I customize it?</label>
+                <div class="accordion-content">
+                    <p>
+                        Absolutely! You can easily customize colors, spacing, animations, icons, and transition speeds. Change the gradient, adjust padding, modify the arrow icon, or add additional styling to match your design system.
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <input type="radio" name="accordion" id="item5" class="accordion-input">
+                <label for="item5" class="accordion-label">Is it responsive?</label>
+                <div class="accordion-content">
+                    <p>
+                        Yes! This accordion is fully responsive and works perfectly on all devices - desktop, tablet, and mobile. The layout adapts automatically, and touch interactions work smoothly on mobile devices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
